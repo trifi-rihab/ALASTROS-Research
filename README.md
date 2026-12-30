@@ -1,7 +1,7 @@
 # ALASTROS
 ### Sovereign Local-Control Architecture for AI Systems
 
-**Author:** Adam Jelai  
+**Author:** Trifi Rihab
 **Role:** Independent Researcher | Embedded Systems Engineering Student  
 **Location:** Tunisia  
 **Status:** Independent Research Proposal — Conceptual Stage
