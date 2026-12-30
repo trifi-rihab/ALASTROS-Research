@@ -26,8 +26,7 @@ and hardware-assisted isolation.
 - Define measurable security and performance benchmarks.
 
 ## Research Documents
-
-Read the ALASTROS Research Proposal (PDF) (ALASTROS_Professional_Research_Proposal_Trifi_Rihab.pdf)
+[Read the ALASTROS Research Proposal (PDF)](ALASTROS_Research_Proposal_Trifi_Rihab.pdf)
 
 ## Contact
 
