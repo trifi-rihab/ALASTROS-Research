@@ -27,8 +27,7 @@ and hardware-assisted isolation.
 
 ## Research Documents
 
-The complete research proposal will be available in the
-`research-paper` folder.
+Read the ALASTROS Research Proposal (PDF) (ALASTROS_Professional_Research_Proposal_Trifi_Rihab.pdf)
 
 ## Contact
 
